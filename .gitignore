@@ -1,0 +1,63 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# ── Dependências ──────────────────────────────────────────────────────────────
+node_modules/
+server/node_modules/
+
+# ── Variáveis de ambiente (nunca subir segredos) ───────────────────────────────
+.env
+.env.local
+.env*.local
+server/.env
+
+# ── Expo ──────────────────────────────────────────────────────────────────────
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# ── Build Android/iOS (gerados pelo Prebuild — não editar manualmente) ─────────
+/android/
+/ios/
+
+# ── Prisma: client gerado (reproduzível com npm run db:generate) ───────────────
+/server/generated/
+
+# ── Chaves e certificados ─────────────────────────────────────────────────────
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+google-services.json
+GoogleService-Info.plist
+
+# ── TypeScript ────────────────────────────────────────────────────────────────
+*.tsbuildinfo
+
+# ── Metro ─────────────────────────────────────────────────────────────────────
+.metro-health-check*
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.log
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+
+# ── Windows ───────────────────────────────────────────────────────────────────
+Thumbs.db
+desktop.ini
+
+# ── Editores e IDEs ───────────────────────────────────────────────────────────
+.vscode/
+.kiro/
+.claude/
+.windsurf/
+*.orig.*
+
+# ── Kotlin (artefatos de build) ───────────────────────────────────────────────
+.kotlin/

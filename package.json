@@ -1,0 +1,49 @@
+{
+  "name": "personalai",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "dependencies": {
+    "@prisma/adapter-neon": "^7.10.1",
+    "@prisma/client": "^7.10.1",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "expo": "~58.1.3",
+    "expo-build-properties": "~58.0.12",
+    "expo-dev-client": "~58.0.23",
+    "expo-device": "~58.0.5",
+    "expo-file-system": "~58.0.18",
+    "expo-splash-screen": "~58.0.15",
+    "expo-status-bar": "~58.0.6",
+    "expo-system-ui": "~58.0.7",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "llama.rn": "^0.13.0",
+    "react": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-device-info": "^15.0.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "eslint": "^9.0.0",
+    "eslint-config-expo": "~58.0.4",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "android:wifi": "expo run:android --device",
+    "android:apk": "cd android && gradlew.bat app:assembleRelease -x lint -x test --configure-on-demand --build-cache -PreactNativeArchitectures=arm64-v8a -PrnllamaBuildFromSource=false",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "lint": "expo lint",
+    "postinstall": "node ./node_modules/llama.rn/install/download-native-artifacts.js"
+  },
+  "private": true,
+  "description": "Chat Android com seleção automática de modelos de IA locais para programação. As mensagens são processadas no aparelho; a internet é necessária para baixar o modelo recomendado na primeira execução.",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
